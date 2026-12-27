@@ -6,7 +6,7 @@ Turn any file into a from-scratch neural model and get the exact original bytes 
 
 **Proof of concept:** an 11-second *Training Day* (2001) car-scene clip (7,213,147 bytes, H.264/AAC MP4) baked into two checkpoints, 604 MB total, recovered byte-for-byte on CPU.
 
-- Hugging Face model: https://huggingface.co/drjoshcsimmons/Training-Day-Car-Clip-Byte-Recall
+- Hugging Face model: https://huggingface.co/drjoshcsimmons/Training-Day-Car-Clip-Byte-Recall (private repo while in research)
 - Source SHA-256: `2d86cba374add9e249a49e87b8c45d9c4205df1b79e0378afc17d48e85e05dd9`
 
 ## Install
